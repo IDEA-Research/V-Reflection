@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./images/Page.png" width="100%">
 
+  [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-red.svg)](https://arxiv.org/html/2604.03307v1)
   [![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://idea-research.github.io/V-Reflection/)
   [![Paper](https://img.shields.io/badge/ArXiv-Paper-brown.svg?logo=arxiv)](https://arxiv.org/html/2604.03307v1)
   [![Model Weights](https://img.shields.io/badge/Model-HuggingFace-blue.svg?logo=huggingface)](https://huggingface.co/garlandchou/V-Reflection)
@@ -8,6 +9,9 @@
 </p>
 
 This repository contains the official implementation of **V-Reflection**, a framework that transforms the MLLM into an **active interrogator** through a "think-then-look" visual reflection mechanism.
+
+## 🔥 News
+- **[2026.12]** 🎉 Our paper **V-Reflection** has been accepted to **AAAI 2027**!
 
 ## Method
 
